@@ -1,0 +1,9 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+Improved using Qwen.
+
+Statement of changes
+The file qwen25_3b_finance_Q6_K.gguf (published in two parts) is a modified version of Qwen2.5-3B-Instruct
+(https://huggingface.co/Qwen/Qwen2.5-3B-Instruct). Changes made by Kamyar Shahrestani in December 2026:
+- fine-tuned with LoRA on synthetic data, and the LoRA weights merged into the model
+- converted to GGUF and quantized to Q6_K
