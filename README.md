@@ -27,5 +27,3 @@ These weights are a modified version of [`Qwen/Qwen2.5-3B-Instruct`](https://hug
 - If you pass the weights on, include [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
 
 [`NOTICE`](NOTICE) lists what was changed compared to the original model.
-
-**Correction:** Until January 2027 this README said that the base model was Apache-2.0 and that these weights were MIT. That was wrong.
